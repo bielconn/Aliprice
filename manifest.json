@@ -11,9 +11,7 @@
     "https://*.aliexpress.com/*",
     "https://*.aliexpress.us/*"
   ],
-  "action": {
-    "default_popup": "popup.html"
-  },
+  "action": {},
   "background": {
     "service_worker": "background.js"
   },
