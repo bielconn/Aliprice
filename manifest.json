@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "AliPrice - Precificador AliExpress",
+  "version": "1.1.1",
+  "description": "Analise vendedores, simule precificação (taxas e lucro) e compare com similares diretamente no AliExpress.",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://*.aliexpress.com/*",
+    "https://*.aliexpress.us/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.aliexpress.com/item/*",
+        "https://*.aliexpress.com/item_detail/*",
+        "https://*.aliexpress.us/item/*",
+        "https://*.aliexpress.us/item_detail/*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_end"
+    },
+    {
+      "matches": [
+        "http://localhost:5173/*",
+        "http://localhost:3000/*",
+        "http://127.0.0.1:5173/*"
+      ],
+      "js": ["dashboard-bridge.js"],
+      "run_at": "document_end"
+    }
+  ]
+}

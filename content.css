@@ -1,0 +1,191 @@
+/* Estilo Modular em Blocos Nativos (Modo Escuro Premium & Clean) */
+
+.ap-modular-block {
+  background: #0f172a !important; /* Slate escuro super limpo */
+  border: 1px solid rgba(255, 255, 255, 0.06) !important;
+  border-radius: 10px !important;
+  padding: 12px !important;
+  margin-bottom: 12px !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  color: #e2e8f0 !important;
+  box-sizing: border-box !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Bloco 3 - Dropshipping Premium (Destaque Indigo Violeta) */
+.ap-dropship-block {
+  background: linear-gradient(135deg, #130f26 0%, #1a103c 100%) !important;
+  border: 1px solid rgba(139, 92, 246, 0.3) !important;
+  border-radius: 10px !important;
+  padding: 12px !important;
+  margin-bottom: 12px !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  color: #e2e8f0 !important;
+  box-sizing: border-box !important;
+  box-shadow: 0 6px 16px rgba(139, 92, 246, 0.1) !important;
+}
+
+#aliprice-chart-block {
+  margin-top: 20px !important;
+}
+
+.ap-modular-block h5, .ap-dropship-block h5 {
+  margin: 0 0 10px 0 !important;
+  font-size: 0.85rem !important;
+  font-weight: 700 !important;
+  color: #ffffff !important;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ap-dropship-block h5 {
+  border-bottom-color: rgba(139, 92, 246, 0.15);
+}
+
+/* Inputs Lado a Lado compactos */
+.ap-grid-inputs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.ap-input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.ap-input-group label {
+  font-size: 0.68rem;
+  color: #94a3b8;
+  margin-bottom: 2px;
+}
+
+.ap-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.ap-prefix {
+  position: absolute;
+  left: 6px;
+  font-size: 0.72rem;
+  color: #64748b;
+}
+
+.ap-input {
+  width: 100%;
+  background: rgba(30, 41, 59, 0.5) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  color: #f8fafc !important;
+  border-radius: 4px !important;
+  padding: 4px 6px 4px 18px !important;
+  font-size: 0.78rem !important;
+  box-sizing: border-box !important;
+}
+
+.ap-input:focus {
+  outline: none !important;
+  border-color: #ff4747 !important;
+  background: rgba(30, 41, 59, 0.7) !important;
+}
+
+/* Estilo do input de markup */
+.ap-dropship-block .ap-input:focus {
+  border-color: #a855f7 !important;
+}
+
+/* Tabela de Resumo */
+.ap-summary-box {
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 6px;
+  padding: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.ap-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+  font-size: 0.75rem;
+}
+
+.ap-label {
+  color: #94a3b8;
+}
+
+.ap-value {
+  font-weight: 600;
+  color: #cbd5e1;
+}
+
+.ap-price-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed rgba(255, 255, 255, 0.08);
+}
+
+.ap-selling-price {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #2ec4b6;
+}
+
+/* Gráfico */
+.ap-canvas {
+  width: 100%;
+  height: 90px;
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+/* Vendedor */
+.ap-seller-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.75rem;
+}
+
+/* Semáforo de Risco */
+.ap-risk-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin: 8px 0 12px 0;
+  border: 1px solid transparent;
+}
+
+.ap-badge {
+  background: rgba(46, 196, 182, 0.15);
+  color: #2ec4b6;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 0.7rem;
+  border: 1px solid rgba(46, 196, 182, 0.2);
+}
+
+.ap-badge-warn {
+  background: rgba(217, 119, 6, 0.15);
+  color: #fbbf24;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 0.7rem;
+  border: 1px solid rgba(217, 119, 6, 0.2);
+}

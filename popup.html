@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>AliPrice Configurações</title>
+  <style>
+    :root {
+      --bg-gradient: linear-gradient(135deg, #1e1e2f 0%, #11111d 100%);
+      --accent-color: #ff4747;
+      --accent-hover: #ff2a2a;
+      --text-color: #f1f1f6;
+      --text-muted: #a0a0b0;
+      --card-bg: rgba(255, 255, 255, 0.05);
+      --card-border: rgba(255, 255, 255, 0.1);
+      --input-bg: rgba(0, 0, 0, 0.2);
+    }
+    
+    body {
+      font-family: 'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg-gradient);
+      color: var(--text-color);
+      margin: 0;
+      padding: 16px;
+      width: 320px;
+      box-sizing: border-box;
+    }
+
+    h2 {
+      margin-top: 0;
+      font-size: 1.25rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(90deg, #ff4747, #ff8a00);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 20px;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .input-wrapper {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .input-wrapper span {
+      position: absolute;
+      left: 12px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    input {
+      width: 100%;
+      background: var(--input-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      color: var(--text-color);
+      padding: 10px 12px;
+      padding-left: 30px;
+      font-size: 0.95rem;
+      box-sizing: border-box;
+      transition: all 0.3s ease;
+    }
+
+    input:focus {
+      outline: none;
+      border-color: var(--accent-color);
+      box-shadow: 0 0 8px rgba(255, 71, 71, 0.2);
+    }
+
+    .section-title {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #ff8a00;
+      margin: 16px 0 10px 0;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--card-border);
+      padding-bottom: 4px;
+    }
+
+    button {
+      width: 100%;
+      background: linear-gradient(90deg, var(--accent-color), #ff6a00);
+      border: none;
+      color: white;
+      padding: 12px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(255, 71, 71, 0.3);
+    }
+
+    .footer {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      text-align: center;
+      margin-top: 16px;
+      border-top: 1px solid var(--card-border);
+      padding-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <h2>AliPrice Extension</h2>
+  
+  <div class="section-title">Precificação Padrão</div>
+
+  <div class="form-group">
+    <label for="taxRate">Impostos padrão (ICMS/Remessa Conforme %)</label>
+    <div class="input-wrapper">
+      <span>%</span>
+      <input type="number" id="taxRate" step="0.01" min="0" placeholder="20.48">
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="profitMargin">Margem de Lucro Desejada</label>
+    <div class="input-wrapper">
+      <span>%</span>
+      <input type="number" id="profitMargin" step="1" min="0" placeholder="30">
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="shippingCost">Custo Fixo de Frete</label>
+    <div class="input-wrapper">
+      <span>$</span>
+      <input type="number" id="shippingCost" step="0.01" min="0" placeholder="0.00">
+    </div>
+  </div>
+
+  <div class="section-title">AliExpress API Oficial</div>
+
+  <div class="form-group">
+    <label for="appKey">App Key</label>
+    <div class="input-wrapper">
+      <span>🔑</span>
+      <input type="text" id="appKey" placeholder="Ex: 50192837">
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="appSecret">App Secret</label>
+    <div class="input-wrapper">
+      <span>🔒</span>
+      <input type="password" id="appSecret" placeholder="Sua senha da API">
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="accessToken">Access Token (Opcional)</label>
+    <div class="input-wrapper">
+      <span>🎟️</span>
+      <input type="password" id="accessToken" placeholder="Token de sessão">
+    </div>
+  </div>
+
+  <button id="saveBtn">Salvar Configurações</button>
+
+  <div class="footer">
+    AliPrice v1.2.0 • Integrado ao AliExpress
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
